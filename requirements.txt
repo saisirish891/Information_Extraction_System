@@ -1,0 +1,10 @@
+streamlit>=1.32
+spacy>=3.7
+nltk>=3.8
+pandas>=2.0
+networkx>=3.1
+matplotlib>=3.7
+dateparser>=1.2
+
+# spaCy English model (installed via: python -m spacy download en_core_web_sm)
+# The app will also attempt to auto-download it on first run.
